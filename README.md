@@ -34,6 +34,8 @@
 <a href="https://en.pronouns.page/@jalbertforever" style="color:#8738A8;">Pronouns Page</a>
 </p>
 
+</p>
+ art by <a href="https://pin.it/3UjLO98d5">gullefjun9</a>
 </td>
 </tr>
 </table>
